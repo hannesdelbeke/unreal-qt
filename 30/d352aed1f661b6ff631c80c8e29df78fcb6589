@@ -1,0 +1,19 @@
+.github/workflows/python-publish.yml
+  s_dbe247a4910e2c::t_6576ab5aafde2a 27,29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "30d352aed1f661b6ff631c80c8e29df78fcb6589",
+  "prompts": {},
+  "sessions": {
+    "s_dbe247a4910e2c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d49dbf29-b41a-4541-a110-38eb30118fd0",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Hannes Delbeke <3758308+hannesdelbeke@users.noreply.github.com>"
+    }
+  }
+}
