@@ -1,5 +1,3 @@
-⚠️ This repo is intended for developers. Artists and other non-developers can use the [Unreal Qt plugin](https://github.com/hannesdelbeke/unreal-qt-plugin) instead.
-
 # Unreal Qt
 
 Qt (PySide6) support for Unreal Engine 5.
