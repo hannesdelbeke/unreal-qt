@@ -5,8 +5,8 @@ demo a slow task blocking the main thread, aka blocking the unreal editor
 
 import sys
 from time import sleep
-from PySide2.QtCore import Qt
-from PySide2.QtWidgets import (
+from PySide6.QtCore import Qt
+from PySide6.QtWidgets import (
     QApplication,
     QLabel,
     QMainWindow,

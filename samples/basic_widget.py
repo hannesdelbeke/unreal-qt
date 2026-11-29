@@ -2,7 +2,7 @@
 qt sample with unreal_qt
 """
 
-from PySide2.QtWidgets import QLabel, QWidget, QVBoxLayout
+from PySide6.QtWidgets import QLabel, QWidget, QVBoxLayout
 
 w = QWidget()
 layout = QVBoxLayout()

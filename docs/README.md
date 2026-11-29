@@ -2,7 +2,7 @@
 
 # Unreal Qt
 
-Qt (PySide6) support for Unreal Engine 5. It likely also works with Unreal Engine 4.
+Qt (PySide6) support for Unreal Engine 5.
 
 - Prevents widgets from disappearing instantly due to garbage collection.
 - Automatically styles all Qt widgets using Xingyu Lei's [unreal_stylesheet](https://github.com/leixingyu/UnrealStylesheet).
@@ -54,28 +54,17 @@ import sample
 ![unreal_qt widget in Unreal Engine](https://user-images.githubusercontent.com/3758308/191580757-f3993797-da80-449e-b9d4-ad311b2f37c5.png)
 
 
-<details>
- <summary>Dark title bar</summary>
-
 ## Dark title bar
 
-On Windows, the window title bar is white by default, and Qt can't change its color.
+On Windows, Qt windows can show a light title bar. `set_dark_title_bar` switches the native title bar to dark, and on Windows 11 also colors it to match Unreal. Native resizing and window buttons keep working.
 
-With unreal_qt, you can add a custom title bar.
+```python
+from unreal_qt.dark_bar import set_dark_title_bar
 
-- Default window bar and frame
+set_dark_title_bar(w)
+```
 
-![Default window bar and frame](https://user-images.githubusercontent.com/3758308/191618705-45914a58-893b-4680-995e-976571b7c7eb.png)
-
-- Custom bar, no frame (no resize support)
-
-![Custom bar without a frame](https://user-images.githubusercontent.com/3758308/191618309-13e7329f-4310-407a-9eef-383a113e1ac1.png)
-
-- Custom bar and frame, no title bar (supports resizing)
-
-![Custom bar and frame without a title bar](https://user-images.githubusercontent.com/3758308/191618151-319b8530-addb-4b9a-a51f-5da0a90a4fd3.png)
-
-</details>
+Call it again if you change the window flags. It does nothing on Linux and macOS.
 
 ## Community
 

@@ -2,7 +2,7 @@ import unreal
 import sys
 
 # sys.path.append('C:/Python27/Lib/site-packages')
-from PySide2 import QtGui, QtUiTools, QtWidgets
+from PySide6 import QtGui, QtUiTools, QtWidgets
 
 WINDOW_NAME = 'Qt Window One'
 # UI_FILE_FULLNAME = __file__.replace('.py', '.ui')
