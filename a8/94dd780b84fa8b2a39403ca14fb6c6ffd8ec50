@@ -1,0 +1,21 @@
+.github/workflows/tmp-check.yml
+  s_dbe247a4910e2c::t_509a0ad3673772 1-29
+.tmpci/titlebar.py
+  s_dbe247a4910e2c::t_1f4f80d19bd459 1-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a894dd780b84fa8b2a39403ca14fb6c6ffd8ec50",
+  "prompts": {},
+  "sessions": {
+    "s_dbe247a4910e2c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d49dbf29-b41a-4541-a110-38eb30118fd0",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Hannes Delbeke <3758308+hannesdelbeke@users.noreply.github.com>"
+    }
+  }
+}
